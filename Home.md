@@ -5,6 +5,8 @@ Using Shriek, you can listen to the user's microphone to do things in game depen
 
 # Setup
 Shriek on its own won't do anything. It needs to be called by other mods to get use out of it.
+
+## Implementation
 The first step is implementation; you can use the Modrinth repository to download the Shriek dependency.
 
 ### Fabric
@@ -35,6 +37,8 @@ dependencies {
     implementation "maven.modrinth:shriek:1.1.1+neoforge"
 }
 ```
+
+## Initalization
 
 Once implemented, you need to download the Vosk model. This is usually activated on Initalization but can still be activated at any time.
 ```java
