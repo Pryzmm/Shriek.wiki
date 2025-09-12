@@ -38,12 +38,12 @@ dependencies {
 }
 ```
 
-## Initalization
+## Initialization
 
-Once implemented, you need to download the Vosk model. This is usually activated on Initalization but can still be activated at any time.
+Once implemented, you need to download the Vosk model. This is usually activated on Initialization but can still be activated at any time.
 ```java
 // Our initialization class
-// The if statement is optional, and is only here to keep Shriek as an optional dependency.
+// The if statement is optional and is only here to keep Shriek as an optional dependency.
 // If you want to make Shriek a required dependency, remove the if statement.
 if (FabricLoader.getInstance().isModLoaded("shriek") && FabricLoader.getInstance().isModLoaded("architectury")) {
     // The string is the model to be downloaded onto the user's device. (https://alphacephei.com/vosk/models)
