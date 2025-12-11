@@ -19,7 +19,7 @@ repositories {
 }
 
 dependencies {
-    modImplementation "maven.modrinth:shriek:1.1.1+fabric"
+    modImplementation "maven.modrinth:shriek:1.1.2+fabric"
 }
 ```
 
@@ -34,7 +34,7 @@ repositories {
 }
 
 dependencies {
-    implementation "maven.modrinth:shriek:1.1.1+neoforge"
+    implementation "maven.modrinth:shriek:1.1.2+neoforge"
 }
 ```
 
