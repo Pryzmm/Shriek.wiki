@@ -4,10 +4,11 @@ Shriek is a Speech to Text API that uses Vosk models to listen to your microphon
 Using Shriek, you can listen to the user's microphone to do things in game depending on what they say.
 
 # Setup
-Shriek on its own won't do anything. It needs to be called by other mods to get use out of it.
+Shriek on its own won't do anything. It needs to be setup and called by other mods to get use out of it.
 
 ## Implementation
-The first step is implementation; you can use the Modrinth repository to download the Shriek dependency.
+The first step is the implementation in your Gradle; you can use the Modrinth repository to download and use Shriek.
+If a new version of Shriek releases, it may take some time for the Modrinth API to set it up.
 
 ### Fabric
 ```java
@@ -85,4 +86,4 @@ public class MicrophoneReader {
 
 Now start up your game; if set up correctly, you should be able to teleport into the sky just by saying the word `sky`.
 > [!NOTE]
-> Vosk **isn't perfect**. You may need to up your microphone volume or say the phrase multiple times in order for it to properly detect what you say.
+> Vosk **isn't perfect**. You may need to up your microphone volume or say the phrase multiple times in order for it to properly detect what you say. You can also download more precise models, at the expense of storage.
